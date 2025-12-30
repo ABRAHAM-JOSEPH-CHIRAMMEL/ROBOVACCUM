@@ -16,6 +16,8 @@ The goal was to design and implement a real-world autonomous cleaning robot, foc
 
 📐 SYSTEM OVERVIEW
 <img width="637" height="532" alt="image" src="https://github.com/user-attachments/assets/ca0ce277-dbb1-4fbc-a567-0cc96f18807c" />
+
+
 The rover is divided into four major subsystems:
 
 Locomotion & Steering
