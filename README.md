@@ -12,7 +12,6 @@ Sensor-based autonomy
 Hardware–software co-design
 The goal was to design and implement a real-world autonomous cleaning robot, focusing on system integration, reliability, and practical engineering constraints.
 
-<img width="400" height="711" alt="image" src="https://github.com/user-attachments/assets/328a571e-20f8-44e3-a104-93d030465732" />
 
 📐 SYSTEM OVERVIEW
 <img width="637" height="532" alt="image" src="https://github.com/user-attachments/assets/ca0ce277-dbb1-4fbc-a567-0cc96f18807c" />
